@@ -9,7 +9,7 @@ npm run sample    # 全書試排，並抽出樣張
 npm run book      # 全書
 ```
 
-可加的參數：`-- --layout vertical` 改用直排，`-- --marks` 加裁切線與出血。成品在 `print/out/`。若已裝有 Chromium，可用環境變數 `CHROMIUM_PATH` 指定，否則由 Vivliostyle 自行下載。
+可加的參數：`-- --layout vertical` 改用直排，`-- --marks` 加裁切線與出血。`-- --src 路徑` 改用另一份譯稿目錄試排。成品在 `print/out/`。若已裝有 Chromium，可用環境變數 `CHROMIUM_PATH` 指定，否則由 Vivliostyle 自行下載。
 
 開本、字號、行距、每行字數、每頁行數、邊距、版權頁文字、樣張所抽篇目都在 `book.config.json`。版心由字號乘字數、行距乘行數得出，切口與地腳是餘數，邊距過小時程式會報錯。標題、引文等樣式在 `book.css`。
 

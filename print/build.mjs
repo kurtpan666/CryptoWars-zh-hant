@@ -7,13 +7,13 @@ import MarkdownIt from "markdown-it";
 import * as mupdf from "mupdf";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const SRC = path.join(HERE, "..", "src");
 const args = process.argv.slice(2);
 const opt = (name) => {
   const i = args.indexOf(`--${name}`);
   return i < 0 ? undefined : args[i + 1];
 };
 
+const SRC = path.resolve(opt("src") ?? path.join(HERE, "..", "src"));
 const config = JSON.parse(fs.readFileSync(path.join(HERE, "book.config.json"), "utf8"));
 const layoutName = opt("layout") ?? config.layout;
 const L = config.layouts[layoutName];
