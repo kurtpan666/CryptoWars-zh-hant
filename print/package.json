@@ -1,0 +1,19 @@
+{
+  "name": "cryptowars-zh-hant-print",
+  "private": true,
+  "description": "《密碼戰爭》紙質書內文排版",
+  "type": "module",
+  "scripts": {
+    "sample": "node build.mjs --sample",
+    "book": "node build.mjs"
+  },
+  "dependencies": {
+    "@expo-google-fonts/iansui": "0.4.5",
+    "@expo-google-fonts/noto-sans-hk": "0.4.4",
+    "@expo-google-fonts/noto-serif-hk": "0.4.4",
+    "@expo-google-fonts/source-serif-4": "0.4.2",
+    "@vivliostyle/cli": "11.6.1",
+    "markdown-it": "15.2.1",
+    "mupdf": "1.28.6"
+  }
+}

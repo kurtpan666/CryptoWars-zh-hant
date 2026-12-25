@@ -1,0 +1,107 @@
+{
+  "layout": "horizontal",
+  "layouts": {
+    "horizontal": {
+      "說明": "橫排，左翻。大三十二開 148 x 210 mm",
+      "writingMode": "horizontal-tb",
+      "trimWidthMm": 148,
+      "trimHeightMm": 210,
+      "bodySizePt": 10.5,
+      "leadingPt": 18,
+      "charsPerLine": 29,
+      "linesPerPage": 26,
+      "marginTopMm": 23,
+      "marginInnerMm": 22
+    },
+    "vertical": {
+      "說明": "直排，右翻。大三十二開 148 x 210 mm",
+      "writingMode": "vertical-rl",
+      "trimWidthMm": 148,
+      "trimHeightMm": 210,
+      "bodySizePt": 10.5,
+      "leadingPt": 18.5,
+      "charsPerLine": 43,
+      "linesPerPage": 16,
+      "marginTopMm": 26,
+      "marginInnerMm": 22
+    }
+  },
+  "bleedMm": 3,
+  "cropMarks": false,
+  "meta": {
+    "title": "密碼戰爭",
+    "subtitle": "數碼時代的私隱之戰",
+    "subtitle2": "數碼加密的政治史",
+    "originalTitle": "Crypto Wars: The Fight for Privacy in the Digital Age: A Political History of Digital Encryption",
+    "author": "Craig Jarvis",
+    "translator": "Kurt Pan",
+    "colophon": [
+      [
+        "書名",
+        "密碼戰爭：數碼時代的私隱之戰"
+      ],
+      [
+        "作者",
+        "Craig Jarvis"
+      ],
+      [
+        "譯者",
+        "Kurt Pan"
+      ],
+      [
+        "出版",
+        "【待填】"
+      ],
+      [
+        "地址及聯絡",
+        "【待填】"
+      ],
+      [
+        "承印",
+        "【待填】"
+      ],
+      [
+        "發行",
+        "【待填】"
+      ],
+      [
+        "版次",
+        "【待填】"
+      ],
+      [
+        "國際書號",
+        "【待填】"
+      ],
+      [
+        "定價",
+        "【待填】"
+      ]
+    ],
+    "rightsNotice": "【原著版權聲明及繁體中文版授權聲明，待原出版社提供指定文字】"
+  },
+  "sample": [
+    {
+      "file": "0-prologue"
+    },
+    {
+      "file": "1-",
+      "maxPages": 9
+    },
+    {
+      "file": "2-"
+    },
+    {
+      "file": "2.6"
+    },
+    {
+      "file": "3-"
+    },
+    {
+      "file": "3.4"
+    },
+    {
+      "file": "3.8",
+      "maxPages": 10
+    }
+  ]
+}
