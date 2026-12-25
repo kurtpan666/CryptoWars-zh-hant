@@ -21,4 +21,4 @@
 - [5.15 阿德爾曼獲得不請自來的資金](5.15-adleman-funding.md)
 - [5.16 自願審查失去效力](5.16-voluntary-review-loses.md)
 - [5.17 第一次密碼戰爭：總結](5.17-cw1-summary.md)
-- [5.18 數位隱私活動家真的產生了影響嗎？](5.18-digital-privacy-activists.md)
+- [5.18 數碼私隱活動家真的產生了影響嗎？](5.18-digital-privacy-activists.md)
