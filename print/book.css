@@ -4,9 +4,9 @@
 @font-face { font-family: Hei; font-weight: 400; src: url(node_modules/@expo-google-fonts/noto-sans-hk/400Regular/NotoSansHK_400Regular.ttf); }
 @font-face { font-family: Hei; font-weight: 700; src: url(node_modules/@expo-google-fonts/noto-sans-hk/600SemiBold/NotoSansHK_600SemiBold.ttf); }
 @font-face { font-family: Kai; font-weight: 400; src: url(node_modules/@expo-google-fonts/iansui/400Regular/Iansui_400Regular.ttf); }
-@font-face { font-family: Lat; font-weight: 400; src: url(node_modules/@expo-google-fonts/source-serif-4/400Regular/SourceSerif4_400Regular.ttf); unicode-range: U+20-7E, U+A1-B6, U+B8-24F, U+2010-2013; }
-@font-face { font-family: Lat; font-weight: 700; src: url(node_modules/@expo-google-fonts/source-serif-4/700Bold/SourceSerif4_700Bold.ttf); unicode-range: U+20-7E, U+A1-B6, U+B8-24F, U+2010-2013; }
-@font-face { font-family: Lat; font-weight: 400; font-style: italic; src: url(node_modules/@expo-google-fonts/source-serif-4/400Regular_Italic/SourceSerif4_400Regular_Italic.ttf); unicode-range: U+20-7E, U+A1-B6, U+B8-24F, U+2010-2013; }
+@font-face { font-family: Lat; font-weight: 400; src: url(node_modules/@expo-google-fonts/source-serif-4/400Regular/SourceSerif4_400Regular.ttf); unicode-range: U+20-7E, U+A1-B6, U+B8-24F, U+2010-2013, U+2070-208E; }
+@font-face { font-family: Lat; font-weight: 700; src: url(node_modules/@expo-google-fonts/source-serif-4/700Bold/SourceSerif4_700Bold.ttf); unicode-range: U+20-7E, U+A1-B6, U+B8-24F, U+2010-2013, U+2070-208E; }
+@font-face { font-family: Lat; font-weight: 400; font-style: italic; src: url(node_modules/@expo-google-fonts/source-serif-4/400Regular_Italic/SourceSerif4_400Regular_Italic.ttf); unicode-range: U+20-7E, U+A1-B6, U+B8-24F, U+2010-2013, U+2070-208E; }
 @font-face { font-family: LatAll; src: url(node_modules/@expo-google-fonts/source-serif-4/400Regular/SourceSerif4_400Regular.ttf); }
 
 :root {
