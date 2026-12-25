@@ -1,4 +1,4 @@
-# 書籍信息
+# 書籍資訊
 
 <div style="text-align: center;">
 <img src="https://images.routledge.com/common/jackets/crclarge/978036764/9780367642488.jpg" alt="Crypto Wars Book Cover" style="max-width: 300px; margin: 20px auto;">
